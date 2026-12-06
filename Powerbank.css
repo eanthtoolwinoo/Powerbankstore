@@ -1,434 +1,465 @@
-*{
-    margin: 0;
-    box-sizing: border-box;
-}
-body{
-    background:skyblue;
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-span{
+
+body {
+    background: skyblue;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+span {
     background: gray;
     color: skyblue;
-    font-size: 100px;
-    padding-right:15px;
+    font-size: 80px;
+    padding: 0 12px;
     border: 2px solid skyblue;
 }
 
-.title{
+.title {
     background: black;
     color: skyblue;
-    min-height: 150px;
+    min-height: 130px;
     text-align: center;
-    font-size: 70px;
-    padding: 20px 0px 0px 20px;
-    text-shadow: 5px 5px 5px;
-
-} 
-.logo{
-    margin: 10px 0px;
+    font-size: 56px;
+    padding: 20px;
+    text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.8);
 }
+
+.logo {
+    margin: 10px 0;
+}
+
+/* Top bar: Menu + Search */
 .menu {
     float: left;
     background: skyblue;
-    height: 30px;
+    min-height: 45px;
+    line-height: 45px;
     text-align: center;
-    padding-top:2px ;
-    padding-bottom: 4px;
     width: 75%;
+    padding: 0 10px;
 }
-a{
+
+a {
     color: black;
     text-decoration: none;
-    font-size: 30px;
-    margin-left: 40px;
-
+    font-size: 20px;
+    margin: 0 18px;
 }
-a:hover{
+
+a:hover {
     background: gray;
     color: aqua;
-    
+    padding: 4px 8px;
+    border-radius: 4px;
 }
-.search{
+
+.search {
     float: right;
     width: 25%;
+    padding: 8px 15px;
+    text-align: right;
 }
-.search input{
-    color: gray;
-    font-size: 16px;
-    padding: 10px;
+
+.search input {
+    color: black;
+    background: white;
+    font-size: 15px;
+    padding: 8px 10px;
     border: none;
     border-radius: 5px;
+    width: 68%;
 }
-.search input:hover{
-    background-color: black;
+
+.search input:hover {
+    background-color: #f0f0f0;
 }
-.search button{
+
+.search button {
+    background: #222;
     color: skyblue;
-    font-size: 19px;
-    padding: 8px 10px;
+    font-size: 15px;
+    padding: 8px 12px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
-.search button:hover{
+
+.search button:hover {
     background-color: black;
 }
 
-.slide{
-    margin-bottom: 0px;
+.slide {
+    clear: both;
+    margin-bottom: 0;
 }
-.pimg{
-   width: 100%;
-   height: 700px;
+
+.pimg {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
 }
-.home{
+
+/* Home Section */
+.home {
     background: skyblue;
-    height: 350px;
-    font-size: 30px;
+    padding: 40px 24px;
+    font-size: 20px;
 }
-.home h2{
+
+.home h2 {
     color: black;
     text-align: center;
-    padding-bottom: 20px;
+    font-size: 32px;
+    margin-bottom: 20px;
 }
-.home p{
-    color:black;
-    text-indent: 50px;
-    line-height: 55px;
-    padding-left: 20px;
+
+.home p {
+    color: black;
+    max-width: 950px;
+    margin: 0 auto;
+    text-indent: 30px;
+    line-height: 1.7;
+    padding-left: 0;
 }
-.container{
+
+/* Products Grid */
+.container {
     background: black;
+    padding: 30px 20px;
 }
-.row:after{
+
+.row::after {
     content: "";
     clear: both;
     display: table;
 }
-.col{
+
+.col {
     width: 25%;
     float: left;
     color: white;
-    line-height: 35px;
-}
-.use{
-    background: white;
-    padding: 30px;
+    padding: 15px;
+    line-height: 1.6;
 }
 
-.col1{
+.col img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Use Section */
+.use {
+    background: white;
+    padding: 40px 24px;
+    overflow: hidden;
+}
+
+.col1 {
     width: 50%;
     float: left;
+    padding: 15px;
 }
-.col1 h2{
-padding-bottom: 10px;
+
+.col1 h2 {
+    padding-bottom: 10px;
 }
-.col1 img{
-    padding-left: 40px;
+
+.col1 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding-left: 0;
+    border-radius: 6px;
 }
-#c{
-    padding-top: 80px;
+
+#c {
+    padding-top: 40px;
     text-align: center;
     font-size: 20px;
-    line-height: 35px;
+    line-height: 1.6;
 }
-.about{
-background-color: black;
-   color: wheat;
+
+/* About Section */
+.about {
+    background-color: black;
+    color: wheat;
+    padding: 40px 24px;
+    clear: both;
 }
-.about h1{
-    padding: 50px 0px 0px 0px;
+
+.about h1 {
+    padding-top: 10px;
     text-align: center;
-    font-size: 50px;
+    font-size: 42px;
 }
-.about p{
-    padding:50px 200px;
-    font-size: 25px;
-    line-height: 50px;
+
+.about p {
+    max-width: 900px;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    font-size: 20px;
+    line-height: 1.8;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-.contact{
+
+/* Contact Section */
+.contact {
     background-color: skyblue;
-    margin: 0px;
+    padding: 40px 24px;
+    overflow: hidden;
 }
-.col2{
+
+.col2 {
     width: 50%;
     float: left;
-    padding-top: 15px;
+    padding: 15px;
 }
-.col2 img{
-    width: 100%;
-    height: 450px;
-}
-.col2 h2{
-    padding-top: 20px;
-    font-size: 50px;
-}
-.col2 h2,p{
-    padding-left: 80px;
-}
-.col2 p{
-    color: black;
-    padding-top: 20px;
-    font-size: 20px;
-}
-.col3{
-    float: left;
-    padding-top: 50px;
-}
-.text{
- margin-left: 250px;
- padding: 15px 120px 15px 20px;
- font-size: 20px;
- margin-bottom: 20px;
-}
-.email{
-    margin-left: 20px;
-    padding: 15px 120px 15px 20px;
-    font-size: 20px;
 
+.col2 img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
 }
-.phone{
-    margin-left: 250px;
-    padding: 15px 528px 15px 20px;
-    font-size: 20px;
-    margin-bottom: 20px;
+
+.col2 h2 {
+    padding-top: 15px;
+    font-size: 36px;
 }
-.comment{
-    margin-left: 250px;
-    padding: 15px 430px 15px 20px;
-    font-size: 20px;
-    margin-bottom: 20px;
+
+.col2 h2,
+.col2 p {
+    padding-left: 0;
 }
-.send{
+
+.col2 p {
+    color: black;
+    padding-top: 12px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.col3 {
+    width: 50%;
+    float: left;
+    padding: 15px;
+}
+
+.text,
+.email,
+.phone,
+.comment {
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: 15px;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+}
+
+.send {
     background-color: black;
     color: white;
-    margin-left: 250px;
-    padding: 5px 35px;
-    font-size: 20px;
+    margin-left: 0;
+    padding: 10px 28px;
+    font-size: 17px;
+    border: none;
+    border-radius: 5px;
     cursor: pointer;
 }
-.address{
-    padding: 50px 10px;
-    font-size: 25px;
-    line-height: 30px;
+
+.send:hover {
+    background-color: #333;
+}
+
+.address {
+    clear: both;
+    max-width: 950px;
+    margin: 20px auto 0;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.7;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-footer{
-    background-color:black;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+.address p {
+    padding-left: 0;
+    margin-bottom: 10px;
 }
-.footercontent{
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    clear: both;
+}
+
+.footercontent {
     width: 100%;
-    padding: 70px 30px 20px;
+    padding: 40px 20px 20px;
 }
-.socialmedia{
+
+.socialmedia {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
 }
-.socialmedia a{
+
+.socialmedia a {
     text-decoration: none;
     padding: 10px;
     background-color: white;
-    margin: 10px;
+    margin: 8px;
     border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
 }
-.socialmedia a i{
-    font-size: 1.5em;
+
+.socialmedia a i {
+    font-size: 1.2em;
     color: black;
-    opacity: 0.9;
 }
-.socialmedia a:hover{
-    background-color: black;
-    transition: 0.5s;
+
+.socialmedia a:hover {
+    background-color: skyblue;
+    transition: 0.3s;
 }
-.socialmedia a:hover i{
-    color: white;
-    transition: 0.5s;
+
+.footernav {
+    margin: 20px 0;
 }
-.footernav{
-    margin: 30px 0;
-}
-.footernav ul{
+
+.footernav ul {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     list-style: none;
 }
-.footernav ul li a{
-    background-color: black;
+
+.footernav ul li a {
+    background-color: transparent;
     color: white;
-    margin: 20px;
-    font-size: 1.3em;
-    opacity: 0.7;
-    transition: 0.5s;
+    margin: 8px 15px;
+    font-size: 16px;
+    opacity: 0.85;
 }
-.footernav ul li a:hover{
+
+.footernav ul li a:hover {
     opacity: 1;
+    color: skyblue;
+    background: transparent;
 }
-.footerbottom{
+
+.footerbottom {
     text-align: center;
+    padding-bottom: 15px;
 }
-.footerbottom p{
+
+.footerbottom p {
     color: white;
-    padding-left: 10px;
+    padding-left: 0;
+    font-size: 14px;
 }
-@media screen and (max-width:750px) {
-    *{
-        box-sizing: border-box;
-        
+
+/* Responsive for Mobile / Tablet */
+@media screen and (max-width: 750px) {
+    body {
+        width: 100%;
     }
-    body{
-        background-color: skyblue;
-        width: 80%;
+
+    .title {
+        width: 100%;
+        font-size: 32px;
     }
-    .title{
-        width: 125%;
-        font-size: 40px;
+
+    span {
+        font-size: 42px;
     }
-    .logo{
+
+    .menu,
+    .search {
         float: none;
+        width: 100%;
+        text-align: center;
     }
-    .menu{
+
+    .menu {
         display: flex;
-        width: 125%;
-        float: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        line-height: normal;
+        padding: 10px;
     }
-    .menu a{
-        font-size: 25px;
-        margin-left: auto;
+
+    .menu a {
+        font-size: 16px;
+        margin: 5px 10px;
     }
-    .search{
+
+    .search input {
+        width: 70%;
+        margin: 0;
+    }
+
+    .pimg {
         width: 100%;
+        height: 260px;
     }
-    .search input{
-        margin: 20px 0px 20px 80px;
+
+    .home {
+        font-size: 17px;
+        padding: 30px 16px;
     }
-    .pimg{
-        width: 125%;
-        height: 400px;
+
+    .col,
+    .col1,
+    .col2,
+    .col3 {
+        float: none;
+        width: 100%;
+        margin-left: 0;
     }
-    .home{
-        font-size: 20px;
-        height: 600px;
+
+    .about p {
+        padding: 10px;
+        font-size: 17px;
     }
-    .home h2{
-        width: 125%;
+
+    .col2 img {
+        height: 220px;
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .col2 h2 {
         font-size: 28px;
+        text-align: left;
     }
-    .home p{
-        width:120%;
-        padding-left: 30px;
-    }
-    .product{
-        width: 125%;
-        box-sizing: border-box;
-    }
-    .col{
-        float: none;
-        width: 50%;
-        margin-left: 15%;
-    }
-    .col h3{
-        width: 80%;
-    }
-    .use{
-        width: 125%;
-    }
-    .col1{
-        float: none;
+
+    .send {
         width: 100%;
     }
-    .col1 img{
-        width: 100%;
-        padding-top: 50px;
-    }
-    .col1 h2{
-        width: 100%;
-    }
-    .col1 p{
-        width: 90%;
-        padding-top: 10px;
-        padding-left: 10px;
-        font-size:25px;
-    }
-    .about{
-        width: 125%;
-    }
-    .about p{
-       width: 100%;
-      padding: 60px;
-    }
-    .contact{
-        width: 125%;
-    }
-    .col2{
-        float: none;
-    }
-    .col2 img{
-        height: 300px;
-        width: 180%;
-        padding-left: 60px;
-    }
-    .col2 h2{
-        width: 170%;
-        text-align: center;
-    }
-    .col2 p{
-        width: 200%;
-        font-size: 20px;
-        padding-left: 20px;
-    }
-    .col3{
-        float: none;
-    }
-    .text,.email{
-        float: none;
-        width: 80%;
-        margin-left: 10%;
-    }
-    .text{
-        margin-bottom: 0px;
-    }
-    .email{
-        margin-bottom: 50px;
-    }
-    .phone,.comment,.send{
-        width: 80%;
-        margin-left: 10%;
-       padding-right: 140px;
-       margin-bottom: 50px;
-    }
-    .send{
-        width: 35%;
-        padding-right: 40px;
-    }
-    .address{
-        width: 100%;
-    }
-    .address p{
-        padding-left: 10px;
-    }
-    footer{
-        width: 125%;
-    }
-    .socialmedia{
-        width: 100%;
-    }
-    .footernav ul{
+
+    .footernav ul {
         flex-direction: column;
+        align-items: center;
     }
-    .footernav ul li{
-        width: 80%;
-        text-align: center;
-        margin: 10px;
-    }
-    .footerbottom{
-        width: 100%;
-    }
-    .footerbottom p{
-        padding-left: 50px;
+
+    .footernav ul li {
+        margin: 5px 0;
     }
 }
